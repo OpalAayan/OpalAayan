@@ -31,28 +31,28 @@
   "languages": [
     {
       "name": "Rust",
-      "bytes": 1664340,
-      "pct": 49.5
+      "bytes": 1669867,
+      "pct": 49.1
     },
     {
       "name": "C",
       "bytes": 394862,
-      "pct": 11.7
+      "pct": 11.6
     },
     {
       "name": "Shell",
       "bytes": 376639,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "Python",
-      "bytes": 302823,
-      "pct": 9.0
+      "bytes": 336195,
+      "pct": 9.9
     },
     {
       "name": "CSS",
       "bytes": 197448,
-      "pct": 5.9
+      "pct": 5.8
     },
     {
       "name": "QML",
@@ -60,6 +60,14 @@
       "pct": 5.5
     }
   ],
-  "other_pct": 7.2,
+  "other_pct": 7.1,
+  "lang_colors": {
+    "C": "#555555",
+    "CSS": "#663399",
+    "Python": "#3572A5",
+    "QML": "#44a51c",
+    "Rust": "#dea584",
+    "Shell": "#89e051"
+  },
   "updated_date": "2026-12-10"
 }

@@ -113,6 +113,23 @@ THEMES: dict[str, dict[str, str]] = {
     },
 }
 
+GITHUB_COLORS_URL = "https://raw.githubusercontent.com/ozh/github-colors/master/colors.json"
+
+FALLBACK_GITHUB_COLORS: dict[str, str] = {
+    "Rust": "#dea584",
+    "C": "#555555",
+    "Shell": "#89e051",
+    "Python": "#3572A5",
+    "CSS": "#663399",
+    "QML": "#44a51c",
+    "Lua": "#000080",
+    "JavaScript": "#f1e05a",
+    "PowerShell": "#012456",
+    "Makefile": "#427819",
+    "C++": "#f34b7d",
+    "HTML": "#e34c26",
+}
+
 LANG_COLOR_KEYS: dict[str, str] = {
     "Rust": "rust",
     "C": "cyan",
@@ -173,6 +190,33 @@ def save_cache(data: dict[str, Any]) -> None:
     CACHE_PATH.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 
+def fetch_github_colors(cached_colors: dict[str, str] | None = None) -> dict[str, str]:
+    merged = dict(FALLBACK_GITHUB_COLORS)
+    if cached_colors:
+        merged.update(cached_colors)
+    try:
+        req = urllib.request.Request(
+            GITHUB_COLORS_URL,
+            headers={"User-Agent": "OpalAayan-Profile-Generator"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+        if isinstance(raw, dict):
+            for lang, entry in raw.items():
+                if isinstance(entry, dict):
+                    color = entry.get("color")
+                    if isinstance(color, str) and color.startswith("#"):
+                        merged[lang] = color
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, json.JSONDecodeError, OSError) as exc:
+        print(f"[warn] ozh/github-colors fetch failed ({exc}); using fallback colors.")
+    return merged
+
+
+def lang_color(name: str, data: dict[str, Any], fallback: str) -> str:
+    colors = data.get("lang_colors") or {}
+    return str(colors.get(name) or FALLBACK_GITHUB_COLORS.get(name) or fallback)
+
+
 def fetch_profile_data() -> dict[str, Any]:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     try:
@@ -220,6 +264,16 @@ def fetch_profile_data() -> dict[str, Any]:
         created_raw = str(user.get("created_at", "2024-05-15T00:00:00Z"))
         since_year = created_raw[:4] if len(created_raw) >= 4 else "2024"
 
+        all_github_colors = fetch_github_colors()
+        needed_langs = {item["name"] for item in top_langs} | {
+            repo["lang"] for repo in FEATURED_REPOS
+        }
+        resolved_colors = {
+            name: all_github_colors[name]
+            for name in sorted(needed_langs)
+            if name in all_github_colors
+        }
+
         data = {
             "username": USERNAME,
             "followers": int(user.get("followers", 0)),
@@ -234,6 +288,7 @@ def fetch_profile_data() -> dict[str, Any]:
             "repo_stars": repo_stars,
             "languages": top_langs,
             "other_pct": other_pct,
+            "lang_colors": resolved_colors,
             "updated_date": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
         }
         save_cache(data)
@@ -503,12 +558,14 @@ def render_terminal(theme_name: str) -> str:
 """
 
 
-def render_repo_card(theme_name: str, repo: dict[str, Any], stars: int) -> str:
+def render_repo_card(
+    theme_name: str, repo: dict[str, Any], stars: int, data: dict[str, Any]
+) -> str:
     t = THEMES[theme_name]
     w, h = 440, 158
     accent = t[repo["accent"]]
     lang = repo["lang"]
-    lang_color = t[LANG_COLOR_KEYS.get(lang, "cyan")]
+    dot_color = lang_color(lang, data, t[LANG_COLOR_KEYS.get(lang, "cyan")])
 
     # Compute pill positions cleanly without overlap
     tag_pills = []
@@ -559,7 +616,7 @@ def render_repo_card(theme_name: str, repo: dict[str, Any], stars: int) -> str:
     <text x="20" y="88" font-family="{SANS_FONT}" font-size="13" fill="{t['secondary']}">{esc(repo['desc2'])}</text>
 
     <!-- Footer: language dot + tags -->
-    <circle cx="25" cy="129" r="4.5" fill="{lang_color}" />
+    <circle cx="25" cy="129" r="4.5" fill="{dot_color}" stroke="{t['text']}" stroke-opacity="0.18" stroke-width="0.7" />
     <text x="36" y="133" font-family="{MONO_FONT}" font-size="11.5" font-weight="600" fill="{t['text']}">{esc(lang)}</text>
     {''.join(tag_pills)}
   </g>
@@ -596,7 +653,14 @@ def render_stats(theme_name: str, data: dict[str, Any]) -> str:
     # Language bar (422px wide, 2px gaps between segments)
     langs = data.get("languages", [])[:6]
     other_pct = float(data.get("other_pct", 0.0))
-    segments = [(item["name"], float(item["pct"]), t[LANG_COLOR_KEYS.get(item["name"], "violet")]) for item in langs]
+    segments = [
+        (
+            item["name"],
+            float(item["pct"]),
+            lang_color(item["name"], data, t[LANG_COLOR_KEYS.get(item["name"], "violet")]),
+        )
+        for item in langs
+    ]
     if other_pct > 0.2:
         segments.append(("Other", other_pct, t["muted"]))
 
@@ -627,11 +691,18 @@ def render_stats(theme_name: str, data: dict[str, Any]) -> str:
         row_idx = idx // 2
         lx = 446 + col_idx * 214
         ly = 98 + row_idx * 27
-        color = t[LANG_COLOR_KEYS.get(item["name"], "violet")]
+        color = lang_color(item["name"], data, t[LANG_COLOR_KEYS.get(item["name"], "violet")])
         legend_svg.append(
-            f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}" />'
+            f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}" stroke="{t["text"]}" stroke-opacity="0.18" stroke-width="0.7" />'
             f'<text x="{lx + 17}" y="{ly}" font-family="{SANS_FONT}" font-size="12.5" font-weight="600" fill="{t["text"]}">{esc(item["name"])}</text>'
             f'<text x="{lx + 196}" y="{ly}" text-anchor="end" font-family="{MONO_FONT}" font-size="11.5" fill="{t["secondary"]}">{item["pct"]:.1f}%</text>'
+        )
+
+    other_footer = ""
+    if other_pct > 0.2:
+        other_footer = (
+            f'<circle cx="450" cy="178.5" r="3.5" fill="{t["muted"]}" />'
+            f'<text x="459" y="182" font-family="{MONO_FONT}" font-size="10" fill="{t["muted"]}">Other · {other_pct:.1f}%</text>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="OpalAayan live GitHub telemetry and language spectrum">
@@ -669,6 +740,7 @@ def render_stats(theme_name: str, data: dict[str, Any]) -> str:
 
     {''.join(legend_svg)}
 
+    {other_footer}
     <text x="868" y="182" text-anchor="end" font-family="{MONO_FONT}" font-size="10" fill="{t['muted']}">synced automatically · {esc(data['updated_date'])}</text>
   </g>
 
@@ -726,7 +798,7 @@ def main() -> None:
             lookup_name = repo.get("repo_name", repo["key"])
             stars = int(repo_stars.get(lookup_name, 0))
             (ASSETS_DIR / f"card-{repo['key']}-{theme_name}.svg").write_text(
-                render_repo_card(theme_name, repo, stars), encoding="utf-8"
+                render_repo_card(theme_name, repo, stars, data), encoding="utf-8"
             )
         (ASSETS_DIR / f"stats-{theme_name}.svg").write_text(
             render_stats(theme_name, data), encoding="utf-8"

@@ -36,7 +36,7 @@
     <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#A9A1BD">15 themes, dynamic grouping, zero GTK or Electron.</text>
 
     <!-- Footer: language dot + tags -->
-    <circle cx="25" cy="129" r="4.5" fill="#7BDFF2" />
+    <circle cx="25" cy="129" r="4.5" fill="#555555" stroke="#F3EFFA" stroke-opacity="0.18" stroke-width="0.7" />
     <text x="36" y="133" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#F3EFFA">C</text>
     <rect x="114" y="119" width="65" height="20" rx="10" fill="#1F1B2D" stroke="#2A253A" stroke-width="1" /><text x="146.5" y="132.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#A9A1BD">Wayland</text><rect x="186" y="119" width="93" height="20" rx="10" fill="#1F1B2D" stroke="#2A253A" stroke-width="1" /><text x="232.5" y="132.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#A9A1BD">Cairo/Pango</text><rect x="286" y="119" width="48" height="20" rx="10" fill="#1F1B2D" stroke="#2A253A" stroke-width="1" /><text x="310.0" y="132.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#A9A1BD">AUR</text>
   </g>
