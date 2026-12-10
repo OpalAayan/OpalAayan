@@ -60,7 +60,7 @@
 
 <br/><br/>
 
-[Reddit](https://www.reddit.com/u/dashinyou69/s/zpXy2Fq1VO) &nbsp;·&nbsp; [AUR](https://aur.archlinux.org/packages/snappy-switcher) &nbsp;·&nbsp; [Codeberg](https://codeberg.org/OpalAayan/fuzzel) &nbsp;·&nbsp; [Dotfiles](https://github.com/OpalAayan/opaldots)
+[Reddit](https://www.reddit.com/user/dashinyou69/) &nbsp;·&nbsp; [AUR](https://aur.archlinux.org/account/YogurtMyFace) &nbsp;·&nbsp; [Codeberg](https://codeberg.org/OpalAayan) &nbsp;·&nbsp; [Dotfiles](https://github.com/OpalAayan/opaldots)
 
 <br/>
 
