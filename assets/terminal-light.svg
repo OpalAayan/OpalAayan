@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-label="Hyprland kitty fastfetch terminal card">
+  <defs>
+    <linearGradient id="term-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9FD" />
+      <stop offset="100%" stop-color="#F3F0FA" />
+    </linearGradient>
+    <linearGradient id="term-top-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B442C2" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#6B4CE6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0E86A8" stop-opacity="0.7" />
+    </linearGradient>
+    <clipPath id="term-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="235" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#term-clip-light)">
+    <rect width="900" height="236" fill="url(#term-bg-light)" />
+    <rect x="0" y="0" width="900" height="34" fill="#ECE7F7" />
+    <rect x="0" y="0" width="900" height="2" fill="url(#term-top-light)" />
+    <line x1="0" y1="34" x2="900" y2="34" stroke="#DFD8EE" stroke-width="1" />
+
+    <!-- Window title bar -->
+    <g transform="translate(18, 9)" fill="none" stroke="#B442C2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="2,4 6,8 2,12" />
+      <line x1="8" y1="12" x2="13" y2="12" />
+    </g>
+    <text x="40" y="21" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#1B1726">kitty — opal@arch:~</text>
+    <text x="880" y="21" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#837A99">[ tiled · fish · fastfetch ]</text>
+
+    <!-- Left pane: minimalist geometric cat/opal emblem -->
+    <g transform="translate(132, 114)">
+      <circle cx="0" cy="0" r="48" fill="#ECE7F7" stroke="#DFD8EE" stroke-width="1.2" />
+      <!-- Cat ears + silhouette -->
+      <path d="M -26 -4 L -24 -32 L -8 -16 Q 0 -19 8 -16 L 24 -32 L 26 -4 Q 28 24 0 26 Q -28 24 -26 -4 Z"
+            fill="#E3DCF2" stroke="#B442C2" stroke-width="1.7" stroke-linejoin="round" />
+      <!-- Inner ears -->
+      <polygon points="-20,-12 -20,-24 -12,-16" fill="#BE3E7B" opacity="0.7" />
+      <polygon points="20,-12 20,-24 12,-16" fill="#BE3E7B" opacity="0.7" />
+      <!-- Eyes + nose -->
+      <circle cx="-10" cy="1" r="2.6" fill="#0E86A8" />
+      <circle cx="10" cy="1" r="2.6" fill="#0E86A8" />
+      <polygon points="0,7 -3,3.5 3,3.5" fill="#B442C2" />
+      <!-- Opal diamond forehead accent -->
+      <polygon points="0,-12 4.5,-6 0,0 -4.5,-6" fill="#6B4CE6" opacity="0.9" />
+    </g>
+    <text x="132" y="186" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#B442C2">(^w^)</text>
+    <text x="132" y="205" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#837A99">hyprland, btw</text>
+
+    <!-- Pane divider -->
+    <line x1="248" y1="50" x2="248" y2="218" stroke="#DFD8EE" stroke-width="1" />
+
+    <!-- Right pane: fastfetch output -->
+    <text x="276" y="64" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#6B4CE6">&gt; fastfetch --preset opal</text>
+    <line x1="276" y1="73" x2="500" y2="73" stroke="#DFD8EE" stroke-width="1" />
+
+    <text x="276" y="92" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#0E86A8">os</text><text x="368" y="92" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#837A99">→</text><text x="390" y="92" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1B1726">Arch Linux · Hyprland (Wayland)</text><text x="276" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#B442C2">languages</text><text x="368" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#837A99">→</text><text x="390" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1B1726">C · Rust · Shell · Python · QML · CSS</text><text x="276" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#6B4CE6">graphics</text><text x="368" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#837A99">→</text><text x="390" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1B1726">wlr-layer-shell · KMS/DRM · Cairo · tiny-skia · Vulkan</text><text x="276" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#158F62">setup</text><text x="368" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#837A99">→</text><text x="390" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1B1726">fish · starship · kitty · neovim · quickshell</text><text x="276" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#BE3E7B">vibe</text><text x="368" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#837A99">→</text><text x="390" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#1B1726">0% idle CPU · zero Electron · good with colors</text>
+    <rect x="276" y="204" width="20" height="8" rx="4" fill="#E3DCF2" />
+    <rect x="302" y="204" width="20" height="8" rx="4" fill="#B442C2" />
+    <rect x="328" y="204" width="20" height="8" rx="4" fill="#BE3E7B" />
+    <rect x="354" y="204" width="20" height="8" rx="4" fill="#6B4CE6" />
+    <rect x="380" y="204" width="20" height="8" rx="4" fill="#0E86A8" />
+    <rect x="406" y="204" width="20" height="8" rx="4" fill="#158F62" />
+    <rect x="432" y="204" width="20" height="8" rx="4" fill="#C86428" />
+    <rect x="458" y="204" width="20" height="8" rx="4" fill="#1B1726" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="235" rx="16" ry="16" fill="none" stroke="#DFD8EE" stroke-width="1" />
+</svg>

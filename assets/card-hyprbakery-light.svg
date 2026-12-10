@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="158" viewBox="0 0 440 158" role="img" aria-label="HyprBakeryRs repository card">
+  <defs>
+    <linearGradient id="card-bg-hyprbakery-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9FD" />
+      <stop offset="100%" stop-color="#F3F0FA" />
+    </linearGradient>
+    <radialGradient id="card-glow-hyprbakery-light" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#BE3E7B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#BE3E7B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="card-clip-hyprbakery-light">
+      <rect x="0.5" y="0.5" width="439" height="157" rx="15" ry="15" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-hyprbakery-light)">
+    <rect width="440" height="158" fill="url(#card-bg-hyprbakery-light)" />
+    <rect width="440" height="158" fill="url(#card-glow-hyprbakery-light)" />
+    <rect x="0" y="0" width="440" height="2.5" fill="#BE3E7B" opacity="0.75" />
+
+    <!-- Header icon + repo name -->
+    <g transform="translate(20,21)" fill="none" stroke="#BE3E7B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 1.5 L9.7 6.3 L14.5 8 L9.7 9.7 L8 14.5 L6.3 9.7 L1.5 8 L6.3 6.3 Z" />
+    </g>
+    <text x="44" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B1726">HyprBakeryRs</text>
+
+    <!-- Live star pill -->
+    <rect x="368" y="18" width="54" height="23" rx="11.5" fill="#EAE4F6" stroke="#DFD8EE" stroke-width="1" />
+    <path d="M 382 24.5 L 383.6 27.9 L 387.3 28.4 L 384.6 30.9 L 385.3 34.5 L 382 32.7 L 378.7 34.5 L 379.4 30.9 L 376.7 28.4 L 380.4 27.9 Z" fill="#BE3E7B" />
+    <text x="392" y="33.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#1B1726">1</text>
+
+    <!-- Description -->
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#544C69">Optimus-aware GPU image &amp; video wallpaper scaler.</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#544C69">Custom GLSL shaders, AI upscaling &amp; Wayland GUI.</text>
+
+    <!-- Footer: language dot + tags -->
+    <circle cx="25" cy="129" r="4.5" fill="#C86428" />
+    <text x="36" y="133" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#1B1726">Rust</text>
+    <rect x="114" y="119" width="58" height="20" rx="10" fill="#EAE4F6" stroke="#DFD8EE" stroke-width="1" /><text x="143.0" y="132.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#544C69">Vulkan</text><rect x="179" y="119" width="86" height="20" rx="10" fill="#EAE4F6" stroke="#DFD8EE" stroke-width="1" /><text x="222.0" y="132.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#544C69">libplacebo</text><rect x="272" y="119" width="86" height="20" rx="10" fill="#EAE4F6" stroke="#DFD8EE" stroke-width="1" /><text x="315.0" y="132.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#544C69">Quickshell</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="439" height="157" rx="15" ry="15" fill="none" stroke="#DFD8EE" stroke-width="1" />
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="OpalAayan serene footer">
+  <defs>
+    <linearGradient id="foot-bg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E0C14" />
+      <stop offset="50%" stop-color="#14111E" />
+      <stop offset="100%" stop-color="#0E0C14" />
+    </linearGradient>
+    <linearGradient id="foot-wave-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7AFFF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#F7AFFF" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#9B82F3" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#7BDFF2" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#7BDFF2" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="foot-clip-dark">
+      <rect x="0.5" y="0.5" width="899" height="63" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#foot-clip-dark)">
+    <rect width="900" height="64" fill="url(#foot-bg-dark)" />
+    <path d="M 0 18 Q 150 6, 300 18 T 600 18 T 900 18" fill="none" stroke="url(#foot-wave-dark)" stroke-width="1.3" />
+    <text x="450" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#A9A1BD">crafted in C, Rust &amp; questionable sleep schedules  ·  <tspan fill="#F7AFFF">(^w^)</tspan></text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="63" rx="14" ry="14" fill="none" stroke="#2A253A" stroke-width="1" />
+</svg>

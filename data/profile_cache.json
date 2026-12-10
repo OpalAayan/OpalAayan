@@ -1,0 +1,65 @@
+{
+  "username": "OpalAayan",
+  "followers": 11,
+  "public_repos": 38,
+  "original_repos": 17,
+  "total_stars": 254,
+  "top_repo": {
+    "name": "snappy-switcher",
+    "stars": 213
+  },
+  "since_year": "2024",
+  "repo_stars": {
+    "Better-Lyrics-Theme": 1,
+    "BlueJ-AuraPulse": 2,
+    "HyprBakeryRs": 1,
+    "JustHighlight": 0,
+    "OpalAayan": 1,
+    "opalbar": 0,
+    "opaldots": 6,
+    "opalterm": 8,
+    "OpalWalls": 2,
+    "snappy-bar": 0,
+    "snappy-dock": 8,
+    "snappy-dock-gtk": 0,
+    "snappy-keys": 2,
+    "snappy-switcher": 213,
+    "wavetux": 2,
+    "WinHypr-Switcher": 5,
+    "WorkNavigator": 3
+  },
+  "languages": [
+    {
+      "name": "Rust",
+      "bytes": 1664340,
+      "pct": 49.5
+    },
+    {
+      "name": "C",
+      "bytes": 394862,
+      "pct": 11.7
+    },
+    {
+      "name": "Shell",
+      "bytes": 376639,
+      "pct": 11.2
+    },
+    {
+      "name": "Python",
+      "bytes": 302823,
+      "pct": 9.0
+    },
+    {
+      "name": "CSS",
+      "bytes": 197448,
+      "pct": 5.9
+    },
+    {
+      "name": "QML",
+      "bytes": 185447,
+      "pct": 5.5
+    }
+  ],
+  "other_pct": 7.2,
+  "updated_date": "2026-12-10"
+}
