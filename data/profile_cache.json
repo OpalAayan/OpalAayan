@@ -3,10 +3,10 @@
   "followers": 11,
   "public_repos": 38,
   "original_repos": 17,
-  "total_stars": 254,
+  "total_stars": 255,
   "top_repo": {
     "name": "snappy-switcher",
-    "stars": 213
+    "stars": 214
   },
   "since_year": "2024",
   "repo_stars": {
@@ -23,7 +23,7 @@
     "snappy-dock": 8,
     "snappy-dock-gtk": 0,
     "snappy-keys": 2,
-    "snappy-switcher": 213,
+    "snappy-switcher": 214,
     "wavetux": 2,
     "WinHypr-Switcher": 5,
     "WorkNavigator": 3
@@ -69,5 +69,5 @@
     "Rust": "#dea584",
     "Shell": "#89e051"
   },
-  "updated_date": "2026-12-11"
+  "updated_date": "2026-12-12"
 }
