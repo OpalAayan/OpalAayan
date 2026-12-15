@@ -41,12 +41,12 @@
     },
     {
       "name": "Python",
-      "bytes": 404602,
+      "bytes": 404897,
       "pct": 11.3
     },
     {
       "name": "Shell",
-      "bytes": 375291,
+      "bytes": 375289,
       "pct": 10.5
     },
     {
@@ -69,5 +69,5 @@
     "Rust": "#dea584",
     "Shell": "#89e051"
   },
-  "updated_date": "2026-12-14"
+  "updated_date": "2026-12-15"
 }
