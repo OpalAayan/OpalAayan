@@ -1,7 +1,7 @@
 {
   "username": "OpalAayan",
   "followers": 11,
-  "public_repos": 38,
+  "public_repos": 39,
   "original_repos": 17,
   "total_stars": 257,
   "top_repo": {
@@ -31,36 +31,36 @@
   "languages": [
     {
       "name": "Rust",
-      "bytes": 1773294,
-      "pct": 49.4
+      "bytes": 1790838,
+      "pct": 46.1
     },
     {
       "name": "C",
-      "bytes": 417509,
-      "pct": 11.6
+      "bytes": 667092,
+      "pct": 17.2
     },
     {
       "name": "Python",
       "bytes": 404897,
-      "pct": 11.3
+      "pct": 10.4
     },
     {
       "name": "Shell",
-      "bytes": 375289,
-      "pct": 10.5
+      "bytes": 392313,
+      "pct": 10.1
     },
     {
       "name": "CSS",
       "bytes": 189946,
-      "pct": 5.3
+      "pct": 4.9
     },
     {
       "name": "QML",
       "bytes": 185447,
-      "pct": 5.2
+      "pct": 4.8
     }
   ],
-  "other_pct": 6.8,
+  "other_pct": 6.6,
   "lang_colors": {
     "C": "#555555",
     "CSS": "#663399",
@@ -69,5 +69,5 @@
     "Rust": "#dea584",
     "Shell": "#89e051"
   },
-  "updated_date": "2026-12-15"
+  "updated_date": "2026-12-16"
 }
