@@ -3,10 +3,10 @@
   "followers": 11,
   "public_repos": 39,
   "original_repos": 17,
-  "total_stars": 257,
+  "total_stars": 258,
   "top_repo": {
     "name": "snappy-switcher",
-    "stars": 215
+    "stars": 216
   },
   "since_year": "2024",
   "repo_stars": {
@@ -23,7 +23,7 @@
     "snappy-dock": 8,
     "snappy-dock-gtk": 0,
     "snappy-keys": 2,
-    "snappy-switcher": 215,
+    "snappy-switcher": 216,
     "wavetux": 2,
     "WinHypr-Switcher": 5,
     "WorkNavigator": 3
@@ -32,35 +32,35 @@
     {
       "name": "Rust",
       "bytes": 1790838,
-      "pct": 46.1
+      "pct": 43.3
     },
     {
       "name": "C",
-      "bytes": 667092,
-      "pct": 17.2
+      "bytes": 901094,
+      "pct": 21.8
     },
     {
       "name": "Python",
-      "bytes": 404897,
-      "pct": 10.4
+      "bytes": 414722,
+      "pct": 10.0
     },
     {
       "name": "Shell",
-      "bytes": 392313,
-      "pct": 10.1
+      "bytes": 398096,
+      "pct": 9.6
     },
     {
       "name": "CSS",
       "bytes": 189946,
-      "pct": 4.9
+      "pct": 4.6
     },
     {
       "name": "QML",
       "bytes": 185447,
-      "pct": 4.8
+      "pct": 4.5
     }
   ],
-  "other_pct": 6.6,
+  "other_pct": 6.2,
   "lang_colors": {
     "C": "#555555",
     "CSS": "#663399",
@@ -69,5 +69,5 @@
     "Rust": "#dea584",
     "Shell": "#89e051"
   },
-  "updated_date": "2026-12-17"
+  "updated_date": "2026-12-18"
 }
